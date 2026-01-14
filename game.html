@@ -1,0 +1,825 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red70\green137\blue204;\red23\green24\blue24;\red140\green211\blue254;
+\red202\green202\blue202;\red109\green109\blue109;\red194\green126\blue101;\red109\green115\blue120;\red212\green212\blue212;
+\red167\green197\blue152;\red113\green192\blue131;\red183\green111\blue247;\red246\green124\blue48;}
+{\*\expandedcolortbl;;\cssrgb\c33725\c61176\c83922;\cssrgb\c11765\c12157\c12549;\cssrgb\c61176\c86275\c99608;
+\cssrgb\c83137\c83137\c83137;\cssrgb\c50196\c50196\c50196;\cssrgb\c80784\c56863\c47059;\cssrgb\c50196\c52549\c54510;\cssrgb\c86275\c86275\c86275;
+\cssrgb\c70980\c80784\c65882;\cssrgb\c50588\c78824\c58431;\cssrgb\c77255\c54118\c97647;\cssrgb\c98039\c56471\c24314;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 <!DOCTYPE\cf4 \strokec4  html\cf2 \strokec2 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 html\cf5 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf7 \strokec7 "en"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 head\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3     \cf6 \strokec6 <\cf2 \strokec2 meta\cf5 \strokec5  \cf4 \strokec4 charset\cf6 \strokec6 =\cf7 \strokec7 "UTF-8"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 meta\cf5 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf7 \strokec7 "viewport"\cf5 \strokec5  \cf4 \strokec4 content\cf6 \strokec6 =\cf7 \strokec7 "width=device-width, initial-scale=1.0"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 title\cf6 \strokec6 >\cf5 \strokec5 ARK: The Lost Expedition\cf6 \strokec6 </\cf2 \strokec2 title\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf8 \strokec8 <!-- Google Fonts: Handwritten (Marck Script) and Ancient Headings (Cinzel) -->\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 link\cf5 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf7 \strokec7 "preconnect"\cf5 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf7 \strokec7 "https://fonts.googleapis.com"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 link\cf5 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf7 \strokec7 "preconnect"\cf5 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf7 \strokec7 "https://fonts.gstatic.com"\cf5 \strokec5  \cf4 \strokec4 crossorigin\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 link\cf5 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf7 \strokec7 "https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Marck+Script&display=swap"\cf5 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf7 \strokec7 "stylesheet"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cb1 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 style\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 :root\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 /* Papyrus / Ancient Egypt Palette */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 --paper-bg:\cf5 \strokec5  #e6d6b8\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 --paper-ink:\cf5 \strokec5  #2c241b\cf9 \strokec9 ;\cf5 \strokec5  \cf8 \strokec8 /* Darker ink for legibility */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 --travel-red:\cf5 \strokec5  #b93b28\cf9 \strokec9 ;\cf5 \strokec5  \cf8 \strokec8 /* Faded red ink */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 --gold-accent:\cf5 \strokec5  #cfa855\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 --ark-orange:\cf5 \strokec5  #d95d00\cf9 \strokec9 ;\cf5 \strokec5  \cf8 \strokec8 /* Darker burnt orange */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 --wood-dark:\cf5 \strokec5  #3e2723\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 --wood-light:\cf5 \strokec5  #5d4037\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 *\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-sizing:\cf5 \strokec5  \cf7 \strokec7 border-box\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin:\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding:\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 body\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf11 \strokec11 'Marck Script'\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 cursive\cf9 \strokec9 ;\cf5 \strokec5  \cf8 \strokec8 /* New Ancient Handwritten Font */\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #1a1a1a\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 var(--paper-ink)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf10 \strokec10 100vh\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 overflow:\cf5 \strokec5  \cf7 \strokec7 hidden\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 flex\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 justify-content:\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 align-items:\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-size:\cf5 \strokec5  \cf10 \strokec10 1.5rem\cf9 \strokec9 ;\cf5 \strokec5  \cf8 \strokec8 /* Increased size for the new font */\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 /* --- MODE 1: THE MAP (Background Layer) --- */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 #map-layer\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 absolute\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 top:\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 left:\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf10 \strokec10 100%\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf10 \strokec10 100%\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  #c2b280\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 z-index:\cf5 \strokec5  \cf10 \strokec10 1\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 filter\cf5 \strokec5  \cf10 \strokec10 0.5s\cf5 \strokec5  \cf7 \strokec7 ease\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 /* Vintage Map Texture Overlay */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 #map-layer::after\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 content:\cf5 \strokec5  \cf11 \strokec11 ""\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 absolute\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 top:\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ;\cf5 \strokec5  \cf4 \strokec4 left:\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ;\cf5 \strokec5  \cf4 \strokec4 width:\cf5 \strokec5  \cf10 \strokec10 100%\cf9 \strokec9 ;\cf5 \strokec5  \cf4 \strokec4 height:\cf5 \strokec5  \cf10 \strokec10 100%\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-image:\cf5 \strokec5  \cb1 \
+\cb3                 \cf7 \strokec7 radial-gradient(circle\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 transparent\cf5 \strokec5  \cf10 \strokec10 60%\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0.4\cf7 \strokec7 )\cf5 \strokec5  \cf10 \strokec10 100%\cf7 \strokec7 )\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 \cf7 \strokec7 url\cf9 \strokec9 (\cf11 \strokec11 "data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.15'/%3E%3C/svg%3E"\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 pointer-events:\cf5 \strokec5  \cf7 \strokec7 none\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .map-svg\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf10 \strokec10 100%\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf10 \strokec10 100%\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 filter:\cf5 \strokec5  \cf7 \strokec7 sepia(\cf10 \strokec10 0.6\cf7 \strokec7 )\cf5 \strokec5  \cf7 \strokec7 contrast(\cf10 \strokec10 1.1\cf7 \strokec7 )\cf5 \strokec5  \cf7 \strokec7 brightness(\cf10 \strokec10 0.9\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \strokec5  \cb1 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .land-shape\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \strokec5  \cf4 \strokec4 fill:\cf5 \strokec5  #d8cba8\cf9 \strokec9 ;\cf5 \strokec5  \cf4 \strokec4 stroke:\cf5 \strokec5  #8b7d6b\cf9 \strokec9 ;\cf5 \strokec5  \cf4 \strokec4 stroke-width:\cf5 \strokec5  \cf10 \strokec10 1\cf9 \strokec9 ;\cf5 \strokec5  \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .water-shape\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \strokec5  \cf4 \strokec4 fill:\cf5 \strokec5  #a3b8c6\cf9 \strokec9 ;\cf5 \strokec5  \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 0.4\cf9 \strokec9 ;\cf5 \strokec5  \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .nile-river\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \strokec5  \cb1 \
+\cb3             \cf4 \strokec4 fill:\cf5 \strokec5  \cf7 \strokec7 none\cf9 \strokec9 ;\cf5 \strokec5  \cb1 \
+\cb3             \cf4 \strokec4 stroke:\cf5 \strokec5  #8da3b5\cf9 \strokec9 ;\cf5 \strokec5  \cb1 \
+\cb3             \cf4 \strokec4 stroke-width:\cf5 \strokec5  \cf10 \strokec10 4\cf9 \strokec9 ;\cf5 \strokec5  \cb1 \
+\cb3             \cf4 \strokec4 stroke-linecap:\cf5 \strokec5  \cf7 \strokec7 round\cf9 \strokec9 ;\cf5 \strokec5  \cb1 \
+\cb3             \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 0.6\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 /* THE RED LINE */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .travel-path\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 fill:\cf5 \strokec5  \cf7 \strokec7 none\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 stroke:\cf5 \strokec5  \cf7 \strokec7 var(--travel-red)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 stroke-width:\cf5 \strokec5  \cf10 \strokec10 5\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 stroke-dasharray:\cf5 \strokec5  \cf10 \strokec10 15\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 10\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 stroke-linecap:\cf5 \strokec5  \cf7 \strokec7 round\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 filter:\cf5 \strokec5  \cf7 \strokec7 drop-shadow(\cf10 \strokec10 1px\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0.3\cf7 \strokec7 ))\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .map-node\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 fill:\cf5 \strokec5  \cf7 \strokec7 var(--paper-ink)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 stroke:\cf5 \strokec5  \cf7 \strokec7 none\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 r:\cf5 \strokec5  \cf10 \strokec10 4\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .map-node.active\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 fill:\cf5 \strokec5  \cf7 \strokec7 var(--travel-red)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 r:\cf5 \strokec5  \cf10 \strokec10 8\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 stroke:\cf5 \strokec5  #e6d6b8\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 stroke-width:\cf5 \strokec5  \cf10 \strokec10 3\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 filter:\cf5 \strokec5  \cf7 \strokec7 drop-shadow(\cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0.5\cf7 \strokec7 ))\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 /* --- HUD (Heads Up Display) --- */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 #hud-layer\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 absolute\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 top:\cf5 \strokec5  \cf10 \strokec10 20px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 right:\cf5 \strokec5  \cf10 \strokec10 20px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 z-index:\cf5 \strokec5  \cf10 \strokec10 100\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 230\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 214\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 184\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.9\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding:\cf5 \strokec5  \cf10 \strokec10 10px\cf5 \strokec5  \cf10 \strokec10 20px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf10 \strokec10 5px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #5d4037\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf11 \strokec11 'Cinzel'\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 serif\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-weight:\cf5 \strokec5  \cf7 \strokec7 bold\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 4px\cf5 \strokec5  \cf10 \strokec10 10px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0.3\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 none\cf9 \strokec9 ;\cf5 \strokec5  \cf8 \strokec8 /* Hidden on intro */\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 /* --- MODE 2: THE PAPYRUS (Foreground Layer) --- */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 #journal-layer\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 relative\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 z-index:\cf5 \strokec5  \cf10 \strokec10 10\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf10 \strokec10 100%\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 max-width:\cf5 \strokec5  \cf10 \strokec10 550px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 perspective:\cf5 \strokec5  \cf10 \strokec10 1000px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 transform\cf5 \strokec5  \cf10 \strokec10 0.8s\cf5 \strokec5  \cf7 \strokec7 ease\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 opacity\cf5 \strokec5  \cf10 \strokec10 0.8s\cf5 \strokec5  \cf7 \strokec7 ease\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 body.traveling\cf5 \strokec5  \cf2 \strokec2 #journal-layer\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translateY(\cf10 \strokec10 100vh\cf7 \strokec7 )\cf5 \strokec5  \cf7 \strokec7 rotate(\cf10 \strokec10 -5deg\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 body.traveling\cf5 \strokec5  \cf2 \strokec2 #map-layer\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 filter:\cf5 \strokec5  \cf7 \strokec7 blur(\cf10 \strokec10 0px\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf2 \strokec2 body:not\cf5 \strokec5 (\cf2 \strokec2 .traveling\cf5 \strokec5 ) \cf2 \strokec2 #map-layer\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 filter:\cf5 \strokec5  \cf7 \strokec7 blur(\cf10 \strokec10 2px\cf7 \strokec7 )\cf5 \strokec5  \cf7 \strokec7 brightness(\cf10 \strokec10 0.7\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 /* Authentic Papyrus Scroll Style */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .journal-book\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  \cf7 \strokec7 var(--paper-bg)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-image:\cf5 \strokec5  \cb1 \
+\cb3                 \cf7 \strokec7 repeating-linear-gradient(\cf10 \strokec10 90deg\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 139\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 69\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 19\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.1\cf7 \strokec7 )\cf5 \strokec5  \cf10 \strokec10 0px\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 139\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 69\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 19\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.05\cf7 \strokec7 )\cf5 \strokec5  \cf10 \strokec10 1px\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 transparent\cf5 \strokec5  \cf10 \strokec10 1px\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 transparent\cf5 \strokec5  \cf10 \strokec10 8px\cf7 \strokec7 )\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 \cf7 \strokec7 repeating-linear-gradient(\cf10 \strokec10 0deg\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 139\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 69\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 19\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.08\cf7 \strokec7 )\cf5 \strokec5  \cf10 \strokec10 0px\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 139\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 69\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 19\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.04\cf7 \strokec7 )\cf5 \strokec5  \cf10 \strokec10 1px\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 transparent\cf5 \strokec5  \cf10 \strokec10 1px\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 transparent\cf5 \strokec5  \cf10 \strokec10 12px\cf7 \strokec7 )\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 \cf7 \strokec7 url\cf9 \strokec9 (\cf11 \strokec11 "data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.6' numOctaves='5' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.2'/%3E%3C/svg%3E"\cf9 \strokec9 ),\cf5 \cb1 \strokec5 \
+\cb3                 \cf7 \strokec7 radial-gradient(ellipse\cf5 \strokec5  \cf7 \strokec7 at\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 transparent\cf5 \strokec5  \cf10 \strokec10 40%\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 80\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 50\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 20\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.3\cf7 \strokec7 )\cf5 \strokec5  \cf10 \strokec10 100%\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf4 \strokec4 padding:\cf5 \strokec5  \cf10 \strokec10 60px\cf5 \strokec5  \cf10 \strokec10 50px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 relative\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 rotate(\cf10 \strokec10 1deg\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf10 \strokec10 255px\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf10 \strokec10 225px\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf9 \strokec9 /\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf10 \strokec10 225px\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf10 \strokec10 255px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf10 \strokec10 3px\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  \cf10 \strokec10 25px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0.6\cf7 \strokec7 )\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 inset\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 60px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 60\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 40\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 20\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.2\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \strokec5  \cb1 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf10 \strokec10 1px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 139\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 69\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 19\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.2\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 max-height:\cf5 \strokec5  \cf10 \strokec10 90vh\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 overflow-y:\cf5 \strokec5  \cf7 \strokec7 auto\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 scrollbar-width:\cf5 \strokec5  \cf7 \strokec7 none\cf9 \strokec9 ;\cf5 \strokec5  \cb1 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf2 \strokec2 .journal-book::-webkit-scrollbar\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \strokec5  \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 none\cf9 \strokec9 ;\cf5 \strokec5  \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .journal-book::after\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 content:\cf5 \strokec5  \cf11 \strokec11 ""\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 absolute\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 z-index:\cf5 \strokec5  \cf10 \strokec10 -1\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 top:\cf5 \strokec5  \cf10 \strokec10 5px\cf9 \strokec9 ;\cf5 \strokec5  \cf4 \strokec4 left:\cf5 \strokec5  \cf10 \strokec10 5px\cf9 \strokec9 ;\cf5 \strokec5  \cf4 \strokec4 right:\cf5 \strokec5  \cf10 \strokec10 5px\cf9 \strokec9 ;\cf5 \strokec5  \cf4 \strokec4 bottom:\cf5 \strokec5  \cf10 \strokec10 5px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf10 \strokec10 225px\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf10 \strokec10 255px\cf5 \strokec5  \cf9 \strokec9 /\cf5 \strokec5  \cf10 \strokec10 255px\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf10 \strokec10 225px\cf5 \strokec5  \cf10 \strokec10 15px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 230\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 214\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 184\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.5\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 rotate(\cf10 \strokec10 -2deg\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf10 \strokec10 10px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0.3\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 header\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 text-align:\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-bottom:\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 60\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 47\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 47\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.3\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-bottom:\cf5 \strokec5  \cf10 \strokec10 20px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding-bottom:\cf5 \strokec5  \cf10 \strokec10 10px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 mask-image:\cf5 \strokec5  \cf7 \strokec7 url\cf9 \strokec9 (\cf11 \strokec11 "data:image/svg+xml,%3Csvg width='100%25' height='100%25' viewBox='0 0 100 100' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0,0 L100,0 L100,100 L0,100 Z' fill='black'/%3E%3C/svg%3E"\cf9 \strokec9 );\cf5 \strokec5  \cb1 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .ark-logo\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 max-width:\cf5 \strokec5  \cf10 \strokec10 200px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 max-height:\cf5 \strokec5  \cf10 \strokec10 100px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 block\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin:\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf7 \strokec7 auto\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf7 \strokec7 auto\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 object-fit:\cf5 \strokec5  \cf7 \strokec7 contain\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 h1\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf11 \strokec11 'Cinzel'\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 serif\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-size:\cf5 \strokec5  \cf10 \strokec10 2.2rem\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  #5d4037\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 text-transform:\cf5 \strokec5  \cf7 \strokec7 uppercase\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 letter-spacing:\cf5 \strokec5  \cf10 \strokec10 2px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-bottom:\cf5 \strokec5  \cf10 \strokec10 5px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 text-shadow:\cf5 \strokec5  \cf10 \strokec10 1px\cf5 \strokec5  \cf10 \strokec10 1px\cf5 \strokec5  \cf10 \strokec10 0px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 255\cf9 \strokec9 ,\cf10 \strokec10 255\cf9 \strokec9 ,\cf10 \strokec10 255\cf9 \strokec9 ,\cf10 \strokec10 0.4\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .location-header\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-size:\cf5 \strokec5  \cf10 \strokec10 1.8rem\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-weight:\cf5 \strokec5  \cf10 \strokec10 700\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 var(--ark-orange)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-bottom:\cf5 \strokec5  \cf10 \strokec10 5px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 flex\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 align-items:\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 justify-content:\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 gap:\cf5 \strokec5  \cf10 \strokec10 10px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf11 \strokec11 'Cinzel'\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 serif\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\cb3         \cb1 \
+\cb3         \cf2 \strokec2 .location-sub\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-size:\cf5 \strokec5  \cf10 \strokec10 1.1rem\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  #6d5047\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 text-align:\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-bottom:\cf5 \strokec5  \cf10 \strokec10 15px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 text-transform:\cf5 \strokec5  \cf7 \strokec7 uppercase\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 letter-spacing:\cf5 \strokec5  \cf10 \strokec10 1px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 0.8\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf11 \strokec11 'Cinzel'\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 serif\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .riddle-text\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-size:\cf5 \strokec5  \cf10 \strokec10 1.6rem\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 line-height:\cf5 \strokec5  \cf10 \strokec10 1.4\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin:\cf5 \strokec5  \cf10 \strokec10 20px\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 min-height:\cf5 \strokec5  \cf10 \strokec10 80px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-weight:\cf5 \strokec5  \cf10 \strokec10 600\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 /* Choice Buttons */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .options-grid\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 grid\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 grid-template-columns:\cf5 \strokec5  \cf10 \strokec10 1fr\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 gap:\cf5 \strokec5  \cf10 \strokec10 15px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-top:\cf5 \strokec5  \cf10 \strokec10 25px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .option-btn\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 255\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 255\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 255\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.4\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 60\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 47\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 47\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.15\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding:\cf5 \strokec5  \cf10 \strokec10 12px\cf5 \strokec5  \cf10 \strokec10 20px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf11 \strokec11 'Marck Script'\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 cursive\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-size:\cf5 \strokec5  \cf10 \strokec10 1.4rem\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-weight:\cf5 \strokec5  \cf10 \strokec10 700\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 text-align:\cf5 \strokec5  \cf7 \strokec7 left\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 cursor:\cf5 \strokec5  \cf7 \strokec7 pointer\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 var(--paper-ink)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 rotate(\cf10 \strokec10 -0.5deg\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 all\cf5 \strokec5  \cf10 \strokec10 0.2s\cf5 \strokec5  \cf7 \strokec7 ease\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 relative\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf10 \strokec10 5px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0.05\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf10 \strokec10 255px\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf10 \strokec10 225px\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf9 \strokec9 /\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf10 \strokec10 225px\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf10 \strokec10 255px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .option-btn:nth-child\cf5 \strokec5 (\cf2 \strokec2 even\cf5 \strokec5 ) \cf9 \strokec9 \{\cf5 \strokec5  \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 rotate(\cf10 \strokec10 0.5deg\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \strokec5  \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .option-btn:hover\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 255\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 255\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 255\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.7\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 scale(\cf10 \strokec10 1.02\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-color:\cf5 \strokec5  \cf7 \strokec7 var(--ark-orange)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 var(--ark-orange)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .option-btn.correct\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  \cf7 \strokec7 var(--ark-orange)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background-color:\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 255\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 107\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.1\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 var(--ark-orange)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .option-btn.wrong\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 text-decoration:\cf5 \strokec5  \cf7 \strokec7 line-through\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  #d32f2f\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 0.7\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .message-area\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-top:\cf5 \strokec5  \cf10 \strokec10 25px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 min-height:\cf5 \strokec5  \cf10 \strokec10 40px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-weight:\cf5 \strokec5  \cf7 \strokec7 bold\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 text-align:\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-size:\cf5 \strokec5  \cf10 \strokec10 1.6rem\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 /* --- INTRO SCREEN --- */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 #intro-screen\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 fixed\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 top:\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ;\cf5 \strokec5  \cf4 \strokec4 left:\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ;\cf5 \strokec5  \cf4 \strokec4 width:\cf5 \strokec5  \cf10 \strokec10 100%\cf9 \strokec9 ;\cf5 \strokec5  \cf4 \strokec4 height:\cf5 \strokec5  \cf10 \strokec10 100%\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 10\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 5\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.95\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 z-index:\cf5 \strokec5  \cf10 \strokec10 200\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 flex\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 flex-direction:\cf5 \strokec5  \cf7 \strokec7 column\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 justify-content:\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 align-items:\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 var(--paper-bg)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 text-align:\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding:\cf5 \strokec5  \cf10 \strokec10 20px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .start-btn\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-top:\cf5 \strokec5  \cf10 \strokec10 40px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  \cf7 \strokec7 var(--ark-orange)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 white\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf7 \strokec7 none\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding:\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf10 \strokec10 40px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf11 \strokec11 'Cinzel'\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 serif\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-size:\cf5 \strokec5  \cf10 \strokec10 1.5rem\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 cursor:\cf5 \strokec5  \cf7 \strokec7 pointer\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf10 \strokec10 4px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 20px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 217\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 93\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.5\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 all\cf5 \strokec5  \cf10 \strokec10 0.3s\cf5 \strokec5  \cf7 \strokec7 ease\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .start-btn:hover\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 scale(\cf10 \strokec10 1.1\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 30px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 217\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 93\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0.8\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 /* --- TREASURE CHEST FINALE --- */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 #ending-screen\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 none\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 flex-direction:\cf5 \strokec5  \cf7 \strokec7 column\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 align-items:\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 justify-content:\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf10 \strokec10 100%\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .chest-container\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 relative\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf10 \strokec10 300px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf10 \strokec10 220px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin-bottom:\cf5 \strokec5  \cf10 \strokec10 30px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .chest-base\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 absolute\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 bottom:\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf10 \strokec10 100%\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf10 \strokec10 140px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  \cf7 \strokec7 var(--wood-dark)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf10 \strokec10 4px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #cfa855\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 10px\cf5 \strokec5  \cf10 \strokec10 10px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 10px\cf5 \strokec5  \cf10 \strokec10 20px\cf5 \strokec5  \cf7 \strokec7 rgba(\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0\cf9 \strokec9 ,\cf10 \strokec10 0.5\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .chest-lid\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 absolute\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 top:\cf5 \strokec5  \cf10 \strokec10 20px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 left:\cf5 \strokec5  \cf10 \strokec10 -10px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf10 \strokec10 320px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf10 \strokec10 80px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  \cf7 \strokec7 var(--wood-light)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf10 \strokec10 4px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #cfa855\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf10 \strokec10 40px\cf5 \strokec5  \cf10 \strokec10 40px\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform-origin:\cf5 \strokec5  \cf7 \strokec7 bottom\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 transform\cf5 \strokec5  \cf10 \strokec10 1s\cf5 \strokec5  \cf7 \strokec7 ease-in-out\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 z-index:\cf5 \strokec5  \cf10 \strokec10 5\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .chest-open\cf5 \strokec5  \cf2 \strokec2 .chest-lid\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 rotateX(\cf10 \strokec10 110deg\cf7 \strokec7 )\cf5 \strokec5  \cf7 \strokec7 translateY(\cf10 \strokec10 -20px\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 /* The Scroll inside the chest */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 #reward-scroll\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 absolute\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 top:\cf5 \strokec5  \cf10 \strokec10 50%\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 left:\cf5 \strokec5  \cf10 \strokec10 50%\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translate(\cf10 \strokec10 -50%\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 0\cf7 \strokec7 )\cf5 \strokec5  \cf7 \strokec7 scale(\cf10 \strokec10 0.5\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf10 \strokec10 200px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  #fff3e0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding:\cf5 \strokec5  \cf10 \strokec10 20px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 text-align:\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf10 \strokec10 1px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  #cfa855\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 box-shadow:\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 0\cf5 \strokec5  \cf10 \strokec10 15px\cf5 \strokec5  \cf7 \strokec7 gold\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 all\cf5 \strokec5  \cf10 \strokec10 1.5s\cf5 \strokec5  \cf7 \strokec7 ease\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 z-index:\cf5 \strokec5  \cf10 \strokec10 2\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .chest-open\cf5 \strokec5  \cf2 \strokec2 #reward-scroll\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translate(\cf10 \strokec10 -50%\cf9 \strokec9 ,\cf5 \strokec5  \cf10 \strokec10 -150px\cf7 \strokec7 )\cf5 \strokec5  \cf7 \strokec7 scale(\cf10 \strokec10 1\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 1\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 z-index:\cf5 \strokec5  \cf10 \strokec10 20\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 /* Locks */\cf5 \cb1 \strokec5 \
+\cb3         \cf2 \strokec2 .locks-container\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 position:\cf5 \strokec5  \cf7 \strokec7 absolute\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 top:\cf5 \strokec5  \cf10 \strokec10 80px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf10 \strokec10 100%\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 flex\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 justify-content:\cf5 \strokec5  \cf7 \strokec7 center\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 gap:\cf5 \strokec5  \cf10 \strokec10 10px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 z-index:\cf5 \strokec5  \cf10 \strokec10 10\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .lock\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 width:\cf5 \strokec5  \cf10 \strokec10 25px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 height:\cf5 \strokec5  \cf10 \strokec10 35px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 background:\cf5 \strokec5  #333\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf10 \strokec10 2px\cf5 \strokec5  \cf7 \strokec7 solid\cf5 \strokec5  \cf7 \strokec7 gold\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border-radius:\cf5 \strokec5  \cf10 \strokec10 5px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transition:\cf5 \strokec5  \cf7 \strokec7 all\cf5 \strokec5  \cf10 \strokec10 0.5s\cf5 \strokec5  \cf7 \strokec7 ease\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .lock.broken\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 translateY(\cf10 \strokec10 100px\cf7 \strokec7 )\cf5 \strokec5  \cf7 \strokec7 rotate(\cf10 \strokec10 45deg\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 opacity:\cf5 \strokec5  \cf10 \strokec10 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf2 \strokec2 .reward-stamp\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 border:\cf5 \strokec5  \cf10 \strokec10 3px\cf5 \strokec5  \cf7 \strokec7 double\cf5 \strokec5  \cf7 \strokec7 var(--travel-red)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 color:\cf5 \strokec5  \cf7 \strokec7 var(--travel-red)\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 padding:\cf5 \strokec5  \cf10 \strokec10 10px\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-family:\cf5 \strokec5  \cf11 \strokec11 'Cinzel'\cf9 \strokec9 ,\cf5 \strokec5  \cf7 \strokec7 serif\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-size:\cf5 \strokec5  \cf10 \strokec10 1.5rem\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 font-weight:\cf5 \strokec5  \cf7 \strokec7 bold\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 transform:\cf5 \strokec5  \cf7 \strokec7 rotate(\cf10 \strokec10 -5deg\cf7 \strokec7 )\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 margin:\cf5 \strokec5  \cf10 \strokec10 10px\cf5 \strokec5  \cf7 \strokec7 auto\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf4 \strokec4 display:\cf5 \strokec5  \cf7 \strokec7 inline-block\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 /* Responsive */\cf5 \cb1 \strokec5 \
+\cb3         @\cf2 \strokec2 media\cf5 \strokec5  (\cf2 \strokec2 min-width:\cf5 \strokec5  600\cf2 \strokec2 px\cf5 \strokec5 ) \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             .options-grid \{ \cf4 \strokec4 grid-template-columns:\cf5 \strokec5  \cf10 \strokec10 1fr\cf5 \strokec5  \cf10 \strokec10 1fr\cf9 \strokec9 ;\cf5 \strokec5  \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\cb3         \}\cb1 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 style\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 head\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 <\cf2 \strokec2 body\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 ""\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3     \cf8 \strokec8 <!-- INTRO SCREEN -->\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "intro-screen"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 img\cf5 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf7 \strokec7 "Colored letters-01 (1).png"\cf5 \strokec5  \cf4 \strokec4 alt\cf6 \strokec6 =\cf7 \strokec7 "ARK Logo"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "ark-logo"\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "margin-bottom: 30px;"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 h1\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "color: var(--gold-accent);"\cf6 \strokec6 >\cf5 \strokec5 The Lost Expedition\cf6 \strokec6 </\cf2 \strokec2 h1\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "font-size: 1.2rem; max-width: 600px; margin: 20px auto; color: #ccc;"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             Journey through ancient Egypt. Solve the riddles. \cf6 \strokec6 <\cf2 \strokec2 br\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             Collect 8 Keys to unlock the Treasure of Knowledge.\cb1 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "start-btn"\cf5 \strokec5  \cf4 \strokec4 onclick\cf6 \strokec6 =\cf7 \strokec7 "startGame()"\cf6 \strokec6 >\cf5 \strokec5 Begin Journey\cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf8 \strokec8 <!-- HUD -->\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "hud-layer"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         Keys: \cf6 \strokec6 <\cf2 \strokec2 span\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "key-count"\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "color: var(--ark-orange);"\cf6 \strokec6 >\cf5 \strokec5 0\cf6 \strokec6 </\cf2 \strokec2 span\cf6 \strokec6 >\cf5 \strokec5 /8 \uc0\u55357 \u56797 \u65039 \cb1 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf8 \strokec8 <!-- LAYER 1: THE MAP (Background) -->\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "map-layer"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 svg\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "map-svg"\cf5 \strokec5  \cf4 \strokec4 viewBox\cf6 \strokec6 =\cf7 \strokec7 "0 0 800 600"\cf5 \strokec5  \cf4 \strokec4 preserveAspectRatio\cf6 \strokec6 =\cf7 \strokec7 "xMidYMid slice"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 <!-- Ocean -->\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 rect\cf5 \strokec5  \cf4 \strokec4 width\cf6 \strokec6 =\cf7 \strokec7 "100%"\cf5 \strokec5  \cf4 \strokec4 height\cf6 \strokec6 =\cf7 \strokec7 "100%"\cf5 \strokec5  \cf4 \strokec4 fill\cf6 \strokec6 =\cf7 \strokec7 "#a3b8c6"\cf5 \strokec5  \cf4 \strokec4 opacity\cf6 \strokec6 =\cf7 \strokec7 "0.3"\cf6 \strokec6 />\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 path\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "land-shape"\cf5 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf7 \strokec7 "M -50 650 L 850 650 L 850 150 L 700 180 L 600 50 L 500 80 L 400 50 L 300 80 L 200 50 L -50 50 Z"\cf5 \strokec5  \cf6 \strokec6 />\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 path\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "water-shape"\cf5 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf7 \strokec7 "M 850 150 L 700 180 L 650 300 L 850 450"\cf5 \strokec5  \cf6 \strokec6 />\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 path\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "nile-river"\cf5 \strokec5  \cf4 \strokec4 d\cf6 \strokec6 =\cf7 \strokec7 "M 450 650 C 420 500 480 400 450 300 S 450 150 400 50"\cf5 \strokec5  \cf6 \strokec6 />\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 g\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "travel-lines"\cf6 \strokec6 ></\cf2 \strokec2 g\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 g\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "map-locations"\cf6 \strokec6 ></\cf2 \strokec2 g\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 svg\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf8 \strokec8 <!-- LAYER 2: THE PAPYRUS (Foreground) -->\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "journal-layer"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "journal-book"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "journal-book"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 header\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 img\cf5 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf7 \strokec7 "Colored letters-01 (1).png"\cf5 \strokec5  \cf4 \strokec4 alt\cf6 \strokec6 =\cf7 \strokec7 "ARK Logo"\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "ark-logo"\cf5 \strokec5  \cf4 \strokec4 onerror\cf6 \strokec6 =\cf7 \strokec7 "this.style.display='none'"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 h1\cf6 \strokec6 >\cf5 \strokec5 ARK Expedition\cf6 \strokec6 </\cf2 \strokec2 h1\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "font-size: 1.1rem; font-family: 'Cinzel', serif;"\cf6 \strokec6 >\cf5 \strokec5 Field Notes\cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 header\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf8 \strokec8 <!-- Standard Content Area -->\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "content-area"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "message-area"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "message-area"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf8 \strokec8 <!-- Ending Screen (Inside Journal) -->\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "ending-screen"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 h2\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "font-family: 'Cinzel'; margin-bottom: 30px;"\cf6 \strokec6 >\cf5 \strokec5 The Final Seal\cf6 \strokec6 </\cf2 \strokec2 h2\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cb1 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "chest-container"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "chest"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "chest-base"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 <!-- Hidden Scroll inside -->\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "reward-scroll"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "font-family: 'Cinzel'; font-weight: bold; font-size: 1.2rem;"\cf6 \strokec6 >\cf5 \strokec5 Treasure Revealed\cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "reward-stamp"\cf6 \strokec6 >\cf5 \strokec5 50% OFF\cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "font-size: 0.9rem; margin-top: 5px;"\cf6 \strokec6 >\cf5 \strokec5 Your first ARK experience\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf6 \strokec6 <\cf2 \strokec2 p\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "font-size: 0.8rem; font-weight: bold;"\cf6 \strokec6 >\cf5 \strokec5 www.ark-consultancy.com\cf6 \strokec6 </\cf2 \strokec2 p\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "chest-lid"\cf6 \strokec6 ></\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "locks-container"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "locks-container"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                         \cf8 \strokec8 <!-- Locks injected via JS -->\cf5 \cb1 \strokec5 \
+\cb3                     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 div\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "ending-text"\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "font-size: 1.2rem;"\cf6 \strokec6 >\cf5 \strokec5 Locked. Needs 8 Keys.\cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                 \cb1 \
+\cb3                 \cf6 \strokec6 <\cf2 \strokec2 button\cf5 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf7 \strokec7 "option-btn"\cf5 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf7 \strokec7 "restart-btn"\cf5 \strokec5  \cf4 \strokec4 style\cf6 \strokec6 =\cf7 \strokec7 "margin-top: 30px; display: none; width: 100%; justify-content: center;"\cf5 \strokec5  \cf4 \strokec4 onclick\cf6 \strokec6 =\cf7 \strokec7 "restartGame()"\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3                     \uc0\u8634  Start New Expedition\cb1 \
+\cb3                 \cf6 \strokec6 </\cf2 \strokec2 button\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3             \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 div\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 <\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cb3         \cf8 \strokec8 // --- GAME DATA ---\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  levels \cf9 \strokec9 =\cf5 \strokec5  \cf9 \strokec9 [\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 title\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "The Pyramid Whisper"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 location\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Giza Plateau"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 desc\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "You hear a voice echoing from the stone blocks\'85"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 riddle\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "According to ARK, what already exists inside people, just like David inside the marble?"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 options\cf9 \strokec9 :\cf5 \strokec5  \cf9 \strokec9 [\cf11 \strokec11 "Unlimited PowerPoint slides"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Hidden potential"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Free coffee motivation"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Training budgets"\cf9 \strokec9 ],\cf5 \cb1 \strokec5 \
+\cb3                 correctIndex\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 1\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 hint\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "It waits for the chisel."\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 success\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Correct! You found a Key! \uc0\u55357 \u56797 \u65039 "\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 x\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 400\cf9 \strokec9 ,\cf5 \strokec5  y\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 150\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \},\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 title\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "The Renaissance Code"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 location\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "The Egyptian Museum"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 desc\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "You find an old letter next to a marble bust..."\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 riddle\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Who created the David Methodology?"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 options\cf9 \strokec9 :\cf5 \strokec5  \cf9 \strokec9 [\cf11 \strokec11 "Leonardo"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Michelangelo"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Donatello"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Raphael"\cf9 \strokec9 ],\cf5 \cb1 \strokec5 \
+\cb3                 correctIndex\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 1\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 hint\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "He saw the angel in the marble."\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 success\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Correct! Another Key found! \uc0\u55357 \u56797 \u65039 "\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 x\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 430\cf9 \strokec9 ,\cf5 \strokec5  y\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 160\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \},\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 title\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "The Scroll of Truth"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 location\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Cairo Citadel"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 desc\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "An ancient scroll crumbles in your hands. One sentence remains\'85"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 riddle\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "ARK believes information alone does NOT do what?"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 options\cf9 \strokec9 :\cf5 \strokec5  \cf9 \strokec9 [\cf11 \strokec11 "Impress managers"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Change people"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Fill slides"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Confuse learners"\cf9 \strokec9 ],\cf5 \cb1 \strokec5 \
+\cb3                 correctIndex\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 1\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 hint\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Knowing is not doing."\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 success\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Correct! Key collected! \uc0\u55357 \u56797 \u65039 "\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 x\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 440\cf9 \strokec9 ,\cf5 \strokec5  y\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 180\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \},\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 title\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "The Museum of Old Trainings"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 location\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Khan El Khalili"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 desc\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Dusty binders everywhere. A guide laughs quietly\'85"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 riddle\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "ARK designs learning to be practiced, lived, and reinforced in what?"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 options\cf9 \strokec9 :\cf5 \strokec5  \cf9 \strokec9 [\cf11 \strokec11 "Exams"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Real contexts"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Training rooms only"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Coffee breaks"\cf9 \strokec9 ],\cf5 \cb1 \strokec5 \
+\cb3                 correctIndex\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 1\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 hint\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Not on paper, but in life."\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 success\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Correct! Key secured! \uc0\u55357 \u56797 \u65039 "\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 x\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 450\cf9 \strokec9 ,\cf5 \strokec5  y\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 170\cf5 \strokec5  \cb1 \
+\cb3             \cf9 \strokec9 \},\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 title\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "The Learning Alchemist"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 location\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Bibliotheca Alexandrina"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 desc\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "A riddle glows on the wall\'85"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 riddle\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "ARK believes AI should be used as what in learning?"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 options\cf9 \strokec9 :\cf5 \strokec5  \cf9 \strokec9 [\cf11 \strokec11 "A replacement for humans"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "A punishment tool"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "An empowerment layer"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "A sci-fi feature"\cf9 \strokec9 ],\cf5 \cb1 \strokec5 \
+\cb3                 correctIndex\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 2\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 hint\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "It helps, it does not replace."\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 success\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Correct! Key found! \uc0\u55357 \u56797 \u65039 "\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 x\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 300\cf9 \strokec9 ,\cf5 \strokec5  y\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 80\cf5 \strokec5  \cb1 \
+\cb3             \cf9 \strokec9 \},\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 title\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "The Upside Down"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 location\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Sinai Desert"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 desc\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "You pick up the company profile, but something feels strange..."\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 riddle\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "What is 'Strange at' the upside-down slide from the company profile?"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 options\cf9 \strokec9 :\cf5 \strokec5  \cf9 \strokec9 [\cf11 \strokec11 "The text is blue"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "The page number is 'upside down'"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "The image is missing"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "The title is wrong"\cf9 \strokec9 ],\cf5 \cb1 \strokec5 \
+\cb3                 correctIndex\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 1\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 hint\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Look at the corners of the page."\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 success\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Correct! Key collected! \uc0\u55357 \u56797 \u65039 "\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 x\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 650\cf9 \strokec9 ,\cf5 \strokec5  y\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 200\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \},\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 title\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "The Treasure Chest"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 location\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Red Sea Coast"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 desc\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Five symbols are engraved on the chest. One must be real\'85"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 riddle\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Which of the following IS an ARK service?"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 options\cf9 \strokec9 :\cf5 \strokec5  \cf9 \strokec9 [\cf11 \strokec11 "Learning Experience"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Sleep Training"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Time Management Apps"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Corporate Yoga"\cf9 \strokec9 ],\cf5 \cb1 \strokec5 \
+\cb3                 correctIndex\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 0\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 hint\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "It is about the Experience."\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 success\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Correct! Only one Key left! \uc0\u55357 \u56797 \u65039 "\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 x\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 700\cf9 \strokec9 ,\cf5 \strokec5  y\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 350\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \},\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 title\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "The Final Gate"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 location\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Valley of the Kings"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 desc\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "The gate will only open if you say the words in order\'85"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 riddle\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "What does ARK stand for?"\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 options\cf9 \strokec9 :\cf5 \strokec5  \cf9 \strokec9 [\cf11 \strokec11 "Analyze. Review. Kickoff."\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Activate. Reveal. Know."\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Assess. Rank. Knowledge."\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "Action. Results. KPI."\cf9 \strokec9 ],\cf5 \cb1 \strokec5 \
+\cb3                 correctIndex\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 1\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 hint\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "A... R... K..."\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 success\cf9 \strokec9 :\cf5 \strokec5  \cf11 \strokec11 "Correct! The Final Key! \uc0\u55357 \u56797 \u65039 "\cf9 \strokec9 ,\cf5 \cb1 \strokec5 \
+\cb3                 x\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 450\cf9 \strokec9 ,\cf5 \strokec5  y\cf9 \strokec9 :\cf5 \strokec5  \cf13 \strokec13 450\cf5 \strokec5  \cb1 \
+\cb3             \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 ];\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  currentLevel \cf9 \strokec9 =\cf5 \strokec5  \cf13 \strokec13 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 let\cf5 \strokec5  keysCollected \cf9 \strokec9 =\cf5 \strokec5  \cf13 \strokec13 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  messageArea \cf9 \strokec9 =\cf5 \strokec5  document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'message-area'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  contentArea \cf9 \strokec9 =\cf5 \strokec5  document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'content-area'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  travelLinesGroup \cf9 \strokec9 =\cf5 \strokec5  document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'travel-lines'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  locationsGroup \cf9 \strokec9 =\cf5 \strokec5  document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'map-locations'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 const\cf5 \strokec5  keyCountSpan \cf9 \strokec9 =\cf5 \strokec5  document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'key-count'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 // Initialize Map Dots\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  initMap\cf9 \strokec9 ()\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             levels\cf9 \strokec9 .\cf5 \strokec5 forEach\cf9 \strokec9 ((\cf5 \strokec5 level\cf9 \strokec9 ,\cf5 \strokec5  index\cf9 \strokec9 )\cf5 \strokec5  \cf9 \strokec9 =>\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  circle \cf9 \strokec9 =\cf5 \strokec5  document\cf9 \strokec9 .\cf5 \strokec5 createElementNS\cf9 \strokec9 (\cf11 \strokec11 "http://www.w3.org/2000/svg"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "circle"\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                 circle\cf9 \strokec9 .\cf5 \strokec5 setAttribute\cf9 \strokec9 (\cf11 \strokec11 "cx"\cf9 \strokec9 ,\cf5 \strokec5  level\cf9 \strokec9 .\cf5 \strokec5 x\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                 circle\cf9 \strokec9 .\cf5 \strokec5 setAttribute\cf9 \strokec9 (\cf11 \strokec11 "cy"\cf9 \strokec9 ,\cf5 \strokec5  level\cf9 \strokec9 .\cf5 \strokec5 y\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                 circle\cf9 \strokec9 .\cf5 \strokec5 setAttribute\cf9 \strokec9 (\cf11 \strokec11 "class"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "map-node"\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                 circle\cf9 \strokec9 .\cf5 \strokec5 setAttribute\cf9 \strokec9 (\cf11 \strokec11 "id"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 `node-\cf9 \strokec9 $\{\cf5 \strokec5 index\cf9 \strokec9 \}\cf11 \strokec11 `\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                 locationsGroup\cf9 \strokec9 .\cf5 \strokec5 appendChild\cf9 \strokec9 (\cf5 \strokec5 circle\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \});\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 // Activate first node\cf5 \cb1 \strokec5 \
+\cb3             document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'node-0'\cf9 \strokec9 ).\cf5 \strokec5 classList\cf9 \strokec9 .\cf5 \strokec5 add\cf9 \strokec9 (\cf11 \strokec11 'active'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  startGame\cf9 \strokec9 ()\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'intro-screen'\cf9 \strokec9 ).\cf5 \strokec5 style\cf9 \strokec9 .\cf5 \strokec5 display \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 'none'\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'hud-layer'\cf9 \strokec9 ).\cf5 \strokec5 style\cf9 \strokec9 .\cf5 \strokec5 display \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 'block'\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 // Render Field Journal\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  renderLevel\cf9 \strokec9 ()\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  level \cf9 \strokec9 =\cf5 \strokec5  levels\cf9 \strokec9 [\cf5 \strokec5 currentLevel\cf9 \strokec9 ];\cf5 \cb1 \strokec5 \
+\cb3             contentArea\cf9 \strokec9 .\cf5 \strokec5 innerHTML \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 ''\cf9 \strokec9 ;\cf5 \strokec5  \cf8 \strokec8 // Clear\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  container \cf9 \strokec9 =\cf5 \strokec5  document\cf9 \strokec9 .\cf5 \strokec5 createElement\cf9 \strokec9 (\cf11 \strokec11 'div'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             container\cf9 \strokec9 .\cf5 \strokec5 innerHTML \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 `\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf11 \cb3 \strokec11                 <div class="location-header">\cf5 \cb1 \strokec5 \
+\cf11 \cb3 \strokec11                     \cf9 \strokec9 $\{\cf5 \strokec5 level\cf9 \strokec9 .\cf5 \strokec5 title\cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\cf11 \cb3 \strokec11                 </div>\cf5 \cb1 \strokec5 \
+\cf11 \cb3 \strokec11                 <div class="location-sub">\cf5 \cb1 \strokec5 \
+\cf11 \cb3 \strokec11                     \uc0\u55357 \u56525  \cf9 \strokec9 $\{\cf5 \strokec5 level\cf9 \strokec9 .\cf5 \strokec5 location\cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\cf11 \cb3 \strokec11                 </div>\cf5 \cb1 \strokec5 \
+\cf11 \cb3 \strokec11                 <div style="font-style: italic; color: #5d4037; font-size: 1.4rem;">\cf9 \strokec9 $\{\cf5 \strokec5 level\cf9 \strokec9 .\cf5 \strokec5 desc\cf9 \strokec9 \}\cf11 \strokec11 </div>\cf5 \cb1 \strokec5 \
+\cf11 \cb3 \strokec11                 <hr style="border: 1px dashed rgba(60, 47, 47, 0.3); margin: 15px 0;">\cf5 \cb1 \strokec5 \
+\cf11 \cb3 \strokec11                 <div class="riddle-text">\cf9 \strokec9 $\{\cf5 \strokec5 level\cf9 \strokec9 .\cf5 \strokec5 riddle\cf9 \strokec9 \}\cf11 \strokec11 </div>\cf5 \cb1 \strokec5 \
+\cf11 \cb3 \strokec11                 \cf5 \cb1 \strokec5 \
+\cf11 \cb3 \strokec11                 <div class="options-grid" id="options-container">\cf5 \cb1 \strokec5 \
+\cf11 \cb3 \strokec11                     <!-- Buttons injected here -->\cf5 \cb1 \strokec5 \
+\cf11 \cb3 \strokec11                 </div>\cf5 \cb1 \strokec5 \
+\cf11 \cb3 \strokec11             `\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf5 \cb3             contentArea\cf9 \strokec9 .\cf5 \strokec5 appendChild\cf9 \strokec9 (\cf5 \strokec5 container\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf8 \strokec8 // Create buttons\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  optsContainer \cf9 \strokec9 =\cf5 \strokec5  container\cf9 \strokec9 .\cf5 \strokec5 querySelector\cf9 \strokec9 (\cf11 \strokec11 '#options-container'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             level\cf9 \strokec9 .\cf5 \strokec5 options\cf9 \strokec9 .\cf5 \strokec5 forEach\cf9 \strokec9 ((\cf5 \strokec5 opt\cf9 \strokec9 ,\cf5 \strokec5  idx\cf9 \strokec9 )\cf5 \strokec5  \cf9 \strokec9 =>\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  btn \cf9 \strokec9 =\cf5 \strokec5  document\cf9 \strokec9 .\cf5 \strokec5 createElement\cf9 \strokec9 (\cf11 \strokec11 'button'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                 btn\cf9 \strokec9 .\cf5 \strokec5 className \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 'option-btn'\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3                 btn\cf9 \strokec9 .\cf5 \strokec5 innerHTML \cf9 \strokec9 =\cf5 \strokec5  opt\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3                 btn\cf9 \strokec9 .\cf5 \strokec5 onclick \cf9 \strokec9 =\cf5 \strokec5  \cf9 \strokec9 ()\cf5 \strokec5  \cf9 \strokec9 =>\cf5 \strokec5  checkAnswer\cf9 \strokec9 (\cf5 \strokec5 idx\cf9 \strokec9 ,\cf5 \strokec5  btn\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                 optsContainer\cf9 \strokec9 .\cf5 \strokec5 appendChild\cf9 \strokec9 (\cf5 \strokec5 btn\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \});\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  checkAnswer\cf9 \strokec9 (\cf5 \strokec5 selectedIndex\cf9 \strokec9 ,\cf5 \strokec5  btnElement\cf9 \strokec9 )\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf8 \strokec8 // Disable all buttons\cf5 \cb1 \strokec5 \
+\cb3             document\cf9 \strokec9 .\cf5 \strokec5 querySelectorAll\cf9 \strokec9 (\cf11 \strokec11 '.option-btn'\cf9 \strokec9 ).\cf5 \strokec5 forEach\cf9 \strokec9 (\cf5 \strokec5 b \cf9 \strokec9 =>\cf5 \strokec5  b\cf9 \strokec9 .\cf5 \strokec5 disabled \cf9 \strokec9 =\cf5 \strokec5  \cf12 \strokec12 true\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  level \cf9 \strokec9 =\cf5 \strokec5  levels\cf9 \strokec9 [\cf5 \strokec5 currentLevel\cf9 \strokec9 ];\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf9 \strokec9 (\cf5 \strokec5 selectedIndex \cf9 \strokec9 ===\cf5 \strokec5  level\cf9 \strokec9 .\cf5 \strokec5 correctIndex\cf9 \strokec9 )\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 btnElement\cf9 \strokec9 .\cf5 \strokec5 classList\cf9 \strokec9 .\cf5 \strokec5 add\cf9 \strokec9 (\cf11 \strokec11 'correct'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                 messageArea\cf9 \strokec9 .\cf5 \strokec5 innerHTML \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 `<span style="color:var(--ark-orange)">\cf9 \strokec9 $\{\cf5 \strokec5 level\cf9 \strokec9 .\cf5 \strokec5 success\cf9 \strokec9 \}\cf11 \strokec11 </span>`\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3                 \cb1 \
+\cb3                 \cf8 \strokec8 // Increment Keys\cf5 \cb1 \strokec5 \
+\cb3                 keysCollected\cf9 \strokec9 ++;\cf5 \cb1 \strokec5 \
+\cb3                 keyCountSpan\cf9 \strokec9 .\cf5 \strokec5 innerText \cf9 \strokec9 =\cf5 \strokec5  keysCollected\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\
+\cb3                 \cf8 \strokec8 // Travel after delay\cf5 \cb1 \strokec5 \
+\cb3                 setTimeout\cf9 \strokec9 (()\cf5 \strokec5  \cf9 \strokec9 =>\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                     startTravelSequence\cf9 \strokec9 ();\cf5 \cb1 \strokec5 \
+\cb3                 \cf9 \strokec9 \},\cf5 \strokec5  \cf13 \strokec13 1500\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf9 \strokec9 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 btnElement\cf9 \strokec9 .\cf5 \strokec5 classList\cf9 \strokec9 .\cf5 \strokec5 add\cf9 \strokec9 (\cf11 \strokec11 'wrong'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                 messageArea\cf9 \strokec9 .\cf5 \strokec5 innerHTML \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 `<span style="color:#d32f2f">\cf9 \strokec9 $\{\cf5 \strokec5 level\cf9 \strokec9 .\cf5 \strokec5 hint\cf9 \strokec9 \}\cf11 \strokec11 </span>`\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3                 \cf8 \strokec8 // Re-enable after delay\cf5 \cb1 \strokec5 \
+\cb3                 setTimeout\cf9 \strokec9 (()\cf5 \strokec5  \cf9 \strokec9 =>\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                     document\cf9 \strokec9 .\cf5 \strokec5 querySelectorAll\cf9 \strokec9 (\cf11 \strokec11 '.option-btn'\cf9 \strokec9 ).\cf5 \strokec5 forEach\cf9 \strokec9 (\cf5 \strokec5 b \cf9 \strokec9 =>\cf5 \strokec5  b\cf9 \strokec9 .\cf5 \strokec5 disabled \cf9 \strokec9 =\cf5 \strokec5  \cf12 \strokec12 false\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf9 \strokec9 \},\cf5 \strokec5  \cf13 \strokec13 1500\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 // --- THE INDIANA JONES EFFECT ---\cf5 \cb1 \strokec5 \
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  startTravelSequence\cf9 \strokec9 ()\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  nextLevel \cf9 \strokec9 =\cf5 \strokec5  currentLevel \cf9 \strokec9 +\cf5 \strokec5  \cf13 \strokec13 1\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 if\cf5 \strokec5  \cf9 \strokec9 (\cf5 \strokec5 nextLevel \cf9 \strokec9 >=\cf5 \strokec5  levels\cf9 \strokec9 .\cf5 \strokec5 length\cf9 \strokec9 )\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 showEnding\cf9 \strokec9 ();\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 return\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf8 \strokec8 // 1. Cut to Map (Hide Journal)\cf5 \cb1 \strokec5 \
+\cb3             document\cf9 \strokec9 .\cf5 \strokec5 body\cf9 \strokec9 .\cf5 \strokec5 classList\cf9 \strokec9 .\cf5 \strokec5 add\cf9 \strokec9 (\cf11 \strokec11 'traveling'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             messageArea\cf9 \strokec9 .\cf5 \strokec5 innerHTML \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 ""\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf8 \strokec8 // 2. Animate Line\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  start \cf9 \strokec9 =\cf5 \strokec5  levels\cf9 \strokec9 [\cf5 \strokec5 currentLevel\cf9 \strokec9 ];\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  end \cf9 \strokec9 =\cf5 \strokec5  levels\cf9 \strokec9 [\cf5 \strokec5 nextLevel\cf9 \strokec9 ];\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf8 \strokec8 // Create Path\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  path \cf9 \strokec9 =\cf5 \strokec5  document\cf9 \strokec9 .\cf5 \strokec5 createElementNS\cf9 \strokec9 (\cf11 \strokec11 "http://www.w3.org/2000/svg"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "path"\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             path\cf9 \strokec9 .\cf5 \strokec5 setAttribute\cf9 \strokec9 (\cf11 \strokec11 "class"\cf9 \strokec9 ,\cf5 \strokec5  \cf11 \strokec11 "travel-path"\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf8 \strokec8 // Curved path logic\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  midX \cf9 \strokec9 =\cf5 \strokec5  \cf9 \strokec9 (\cf5 \strokec5 start\cf9 \strokec9 .\cf5 \strokec5 x \cf9 \strokec9 +\cf5 \strokec5  end\cf9 \strokec9 .\cf5 \strokec5 x\cf9 \strokec9 )\cf5 \strokec5  \cf9 \strokec9 /\cf5 \strokec5  \cf13 \strokec13 2\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  midY \cf9 \strokec9 =\cf5 \strokec5  \cf9 \strokec9 (\cf5 \strokec5 start\cf9 \strokec9 .\cf5 \strokec5 y \cf9 \strokec9 +\cf5 \strokec5  end\cf9 \strokec9 .\cf5 \strokec5 y\cf9 \strokec9 )\cf5 \strokec5  \cf9 \strokec9 /\cf5 \strokec5  \cf13 \strokec13 2\cf5 \strokec5  \cf9 \strokec9 -\cf5 \strokec5  \cf13 \strokec13 50\cf9 \strokec9 ;\cf5 \strokec5  \cb1 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  d \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 `M \cf9 \strokec9 $\{\cf5 \strokec5 start\cf9 \strokec9 .\cf5 \strokec5 x\cf9 \strokec9 \}\cf11 \strokec11  \cf9 \strokec9 $\{\cf5 \strokec5 start\cf9 \strokec9 .\cf5 \strokec5 y\cf9 \strokec9 \}\cf11 \strokec11  Q \cf9 \strokec9 $\{\cf5 \strokec5 midX\cf9 \strokec9 \}\cf11 \strokec11  \cf9 \strokec9 $\{\cf5 \strokec5 midY\cf9 \strokec9 \}\cf11 \strokec11  \cf9 \strokec9 $\{\cf5 \strokec5 end\cf9 \strokec9 .\cf5 \strokec5 x\cf9 \strokec9 \}\cf11 \strokec11  \cf9 \strokec9 $\{\cf5 \strokec5 end\cf9 \strokec9 .\cf5 \strokec5 y\cf9 \strokec9 \}\cf11 \strokec11 `\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             path\cf9 \strokec9 .\cf5 \strokec5 setAttribute\cf9 \strokec9 (\cf11 \strokec11 "d"\cf9 \strokec9 ,\cf5 \strokec5  d\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             travelLinesGroup\cf9 \strokec9 .\cf5 \strokec5 appendChild\cf9 \strokec9 (\cf5 \strokec5 path\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf8 \strokec8 // Animate Drawing\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  length \cf9 \strokec9 =\cf5 \strokec5  path\cf9 \strokec9 .\cf5 \strokec5 getTotalLength\cf9 \strokec9 ();\cf5 \cb1 \strokec5 \
+\cb3             path\cf9 \strokec9 .\cf5 \strokec5 style\cf9 \strokec9 .\cf5 \strokec5 strokeDasharray \cf9 \strokec9 =\cf5 \strokec5  length\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             path\cf9 \strokec9 .\cf5 \strokec5 style\cf9 \strokec9 .\cf5 \strokec5 strokeDashoffset \cf9 \strokec9 =\cf5 \strokec5  length\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             path\cf9 \strokec9 .\cf5 \strokec5 getBoundingClientRect\cf9 \strokec9 ();\cf5 \strokec5  \cf8 \strokec8 // Force reflow\cf5 \cb1 \strokec5 \
+\cb3             path\cf9 \strokec9 .\cf5 \strokec5 style\cf9 \strokec9 .\cf5 \strokec5 transition \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 "stroke-dashoffset 2.5s ease-in-out"\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             setTimeout\cf9 \strokec9 (()\cf5 \strokec5  \cf9 \strokec9 =>\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \strokec5  path\cf9 \strokec9 .\cf5 \strokec5 style\cf9 \strokec9 .\cf5 \strokec5 strokeDashoffset \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 '0'\cf9 \strokec9 ;\cf5 \strokec5  \cf9 \strokec9 \},\cf5 \strokec5  \cf13 \strokec13 100\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf8 \strokec8 // 3. Arrive and Show Next Journal\cf5 \cb1 \strokec5 \
+\cb3             setTimeout\cf9 \strokec9 (()\cf5 \strokec5  \cf9 \strokec9 =>\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 `node-\cf9 \strokec9 $\{\cf5 \strokec5 currentLevel\cf9 \strokec9 \}\cf11 \strokec11 `\cf9 \strokec9 ).\cf5 \strokec5 classList\cf9 \strokec9 .\cf5 \strokec5 remove\cf9 \strokec9 (\cf11 \strokec11 'active'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                 document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 `node-\cf9 \strokec9 $\{\cf5 \strokec5 nextLevel\cf9 \strokec9 \}\cf11 \strokec11 `\cf9 \strokec9 ).\cf5 \strokec5 classList\cf9 \strokec9 .\cf5 \strokec5 add\cf9 \strokec9 (\cf11 \strokec11 'active'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                 currentLevel \cf9 \strokec9 =\cf5 \strokec5  nextLevel\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3                 renderLevel\cf9 \strokec9 ();\cf5 \cb1 \strokec5 \
+\cb3                 document\cf9 \strokec9 .\cf5 \strokec5 body\cf9 \strokec9 .\cf5 \strokec5 classList\cf9 \strokec9 .\cf5 \strokec5 remove\cf9 \strokec9 (\cf11 \strokec11 'traveling'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \},\cf5 \strokec5  \cf13 \strokec13 3000\cf9 \strokec9 );\cf5 \strokec5  \cb1 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  showEnding\cf9 \strokec9 ()\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             document\cf9 \strokec9 .\cf5 \strokec5 body\cf9 \strokec9 .\cf5 \strokec5 classList\cf9 \strokec9 .\cf5 \strokec5 remove\cf9 \strokec9 (\cf11 \strokec11 'traveling'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             contentArea\cf9 \strokec9 .\cf5 \strokec5 style\cf9 \strokec9 .\cf5 \strokec5 display \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 'none'\cf9 \strokec9 ;\cf5 \strokec5  \cf8 \strokec8 // Hide normal content\cf5 \cb1 \strokec5 \
+\cb3             messageArea\cf9 \strokec9 .\cf5 \strokec5 innerHTML \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 ''\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  endingScreen \cf9 \strokec9 =\cf5 \strokec5  document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'ending-screen'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             endingScreen\cf9 \strokec9 .\cf5 \strokec5 style\cf9 \strokec9 .\cf5 \strokec5 display \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 'flex'\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf8 \strokec8 // Generate Locks\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  lockContainer \cf9 \strokec9 =\cf5 \strokec5  document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'locks-container'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             lockContainer\cf9 \strokec9 .\cf5 \strokec5 innerHTML \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 ''\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 for\cf9 \strokec9 (\cf12 \strokec12 let\cf5 \strokec5  i\cf9 \strokec9 =\cf13 \strokec13 0\cf9 \strokec9 ;\cf5 \strokec5  i\cf9 \strokec9 <\cf13 \strokec13 8\cf9 \strokec9 ;\cf5 \strokec5  i\cf9 \strokec9 ++)\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 const\cf5 \strokec5  lock \cf9 \strokec9 =\cf5 \strokec5  document\cf9 \strokec9 .\cf5 \strokec5 createElement\cf9 \strokec9 (\cf11 \strokec11 'div'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                 lock\cf9 \strokec9 .\cf5 \strokec5 className \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 'lock'\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3                 lock\cf9 \strokec9 .\cf5 \strokec5 id \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 `lock-\cf9 \strokec9 $\{\cf5 \strokec5 i\cf9 \strokec9 \}\cf11 \strokec11 `\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3                 lockContainer\cf9 \strokec9 .\cf5 \strokec5 appendChild\cf9 \strokec9 (\cf5 \strokec5 lock\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf8 \strokec8 // Start Unlocking Animation Sequence\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 let\cf5 \strokec5  i \cf9 \strokec9 =\cf5 \strokec5  \cf13 \strokec13 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  statusText \cf9 \strokec9 =\cf5 \strokec5  document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'ending-text'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             statusText\cf9 \strokec9 .\cf5 \strokec5 innerText \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 "Inserting Keys..."\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\
+\cb3             \cf12 \strokec12 const\cf5 \strokec5  interval \cf9 \strokec9 =\cf5 \strokec5  setInterval\cf9 \strokec9 (()\cf5 \strokec5  \cf9 \strokec9 =>\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 \cf12 \strokec12 if\cf5 \strokec5  \cf9 \strokec9 (\cf5 \strokec5 i \cf9 \strokec9 <\cf5 \strokec5  keysCollected\cf9 \strokec9 )\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 // Break a lock\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 const\cf5 \strokec5  lock \cf9 \strokec9 =\cf5 \strokec5  document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 `lock-\cf9 \strokec9 $\{\cf5 \strokec5 i\cf9 \strokec9 \}\cf11 \strokec11 `\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                     \cf12 \strokec12 if\cf9 \strokec9 (\cf5 \strokec5 lock\cf9 \strokec9 )\cf5 \strokec5  lock\cf9 \strokec9 .\cf5 \strokec5 classList\cf9 \strokec9 .\cf5 \strokec5 add\cf9 \strokec9 (\cf11 \strokec11 'broken'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                     i\cf9 \strokec9 ++;\cf5 \cb1 \strokec5 \
+\cb3                 \cf9 \strokec9 \}\cf5 \strokec5  \cf12 \strokec12 else\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                     clearInterval\cf9 \strokec9 (\cf5 \strokec5 interval\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                     \cf8 \strokec8 // Open Chest\cf5 \cb1 \strokec5 \
+\cb3                     statusText\cf9 \strokec9 .\cf5 \strokec5 innerText \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 "Opening..."\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3                     setTimeout\cf9 \strokec9 (()\cf5 \strokec5  \cf9 \strokec9 =>\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                         document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'chest'\cf9 \strokec9 ).\cf5 \strokec5 classList\cf9 \strokec9 .\cf5 \strokec5 add\cf9 \strokec9 (\cf11 \strokec11 'chest-open'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                         statusText\cf9 \strokec9 .\cf5 \strokec5 innerText \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 "Treasure Revealed."\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3                         document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'restart-btn'\cf9 \strokec9 ).\cf5 \strokec5 style\cf9 \strokec9 .\cf5 \strokec5 display \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 'flex'\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3                     \cf9 \strokec9 \},\cf5 \strokec5  \cf13 \strokec13 800\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3                 \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \},\cf5 \strokec5  \cf13 \strokec13 500\cf9 \strokec9 );\cf5 \strokec5  \cf8 \strokec8 // Speed of unlocking\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf12 \strokec12 function\cf5 \strokec5  restartGame\cf9 \strokec9 ()\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3             currentLevel \cf9 \strokec9 =\cf5 \strokec5  \cf13 \strokec13 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             keysCollected \cf9 \strokec9 =\cf5 \strokec5  \cf13 \strokec13 0\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             keyCountSpan\cf9 \strokec9 .\cf5 \strokec5 innerText \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 "0"\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             \cf8 \strokec8 // Reset UI\cf5 \cb1 \strokec5 \
+\cb3             travelLinesGroup\cf9 \strokec9 .\cf5 \strokec5 innerHTML \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 ''\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             document\cf9 \strokec9 .\cf5 \strokec5 querySelectorAll\cf9 \strokec9 (\cf11 \strokec11 '.map-node'\cf9 \strokec9 ).\cf5 \strokec5 forEach\cf9 \strokec9 (\cf5 \strokec5 node \cf9 \strokec9 =>\cf5 \strokec5  \cf9 \strokec9 \{\cf5 \cb1 \strokec5 \
+\cb3                 node\cf9 \strokec9 .\cf5 \strokec5 classList\cf9 \strokec9 .\cf5 \strokec5 remove\cf9 \strokec9 (\cf11 \strokec11 'active'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             \cf9 \strokec9 \});\cf5 \cb1 \strokec5 \
+\cb3             document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'node-0'\cf9 \strokec9 ).\cf5 \strokec5 classList\cf9 \strokec9 .\cf5 \strokec5 add\cf9 \strokec9 (\cf11 \strokec11 'active'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'chest'\cf9 \strokec9 ).\cf5 \strokec5 classList\cf9 \strokec9 .\cf5 \strokec5 remove\cf9 \strokec9 (\cf11 \strokec11 'chest-open'\cf9 \strokec9 );\cf5 \cb1 \strokec5 \
+\cb3             document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'ending-screen'\cf9 \strokec9 ).\cf5 \strokec5 style\cf9 \strokec9 .\cf5 \strokec5 display \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 'none'\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'content-area'\cf9 \strokec9 ).\cf5 \strokec5 style\cf9 \strokec9 .\cf5 \strokec5 display \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 'block'\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             document\cf9 \strokec9 .\cf5 \strokec5 getElementById\cf9 \strokec9 (\cf11 \strokec11 'restart-btn'\cf9 \strokec9 ).\cf5 \strokec5 style\cf9 \strokec9 .\cf5 \strokec5 display \cf9 \strokec9 =\cf5 \strokec5  \cf11 \strokec11 'none'\cf9 \strokec9 ;\cf5 \cb1 \strokec5 \
+\cb3             \cb1 \
+\cb3             renderLevel\cf9 \strokec9 ();\cf5 \cb1 \strokec5 \
+\cb3         \cf9 \strokec9 \}\cf5 \cb1 \strokec5 \
+\
+\cb3         \cf8 \strokec8 // Init\cf5 \cb1 \strokec5 \
+\cb3         initMap\cf9 \strokec9 ();\cf5 \cb1 \strokec5 \
+\cb3         renderLevel\cf9 \strokec9 ();\cf5 \cb1 \strokec5 \
+\
+\cb3     \cf6 \strokec6 </\cf2 \strokec2 script\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 body\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+\cf6 \cb3 \strokec6 </\cf2 \strokec2 html\cf6 \strokec6 >\cf5 \cb1 \strokec5 \
+}
